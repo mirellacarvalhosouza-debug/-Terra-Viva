@@ -1,0 +1,106 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color:#f4f4f4;
+}
+
+/* CABEÇALHO */
+
+header{
+    background-color:#2e7d32;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+header h1{
+    font-size:45px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:18px;
+}
+
+/* MENU */
+
+nav{
+    margin-top:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#c8e6c9;
+}
+
+/* BANNER */
+
+.banner{
+    background-image:url("https://images.unsplash.com/photo-1500937386664-56d1dfef3854");
+    background-size:cover;
+    background-position:center;
+
+    height:350px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+    text-align:center;
+
+    font-size:35px;
+
+    text-shadow:2px 2px 5px black;
+}
+
+/* SEÇÕES */
+
+section{
+    padding:40px;
+}
+
+h2{
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+.caixa{
+    background:white;
+
+    width:80%;
+    margin:auto;
+
+    padding:30px;
+
+    border-radius:12px;
+
+    box-shadow:0 0 10px rgba(0,0,0,0.1);
+
+    text-align:center;
+}
+
+.caixa p{
+    font-size:18px;
+    line-height:1.6;
+}
+
+/* RODAPÉ */
+
+footer{
+    background-color:#1b5e20;
+    color:white;
+
+    text-align:center;
+
+    padding:20px;
+
+    margin-top:30px;
+}
